@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [],
+  "verify": ["python3", "-B", "-m", "hotstore", "verify", "--data", "workdata/verify"],
+  "demo": ["python3", "-B", "-m", "hotstore", "demo", "--data", "workdata/demo"]
+}

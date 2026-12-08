@@ -1,5 +1,3 @@
-
-
 # Pointwise local credentials and dependencies
 node_modules/
 .venv/
@@ -15,3 +13,6 @@ credentials.json
 *token*.json
 *.pem
 *.key
+
+# Generated store data directories
+workdata/
